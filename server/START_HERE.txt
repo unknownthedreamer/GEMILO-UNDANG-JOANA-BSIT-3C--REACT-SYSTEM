@@ -1,0 +1,65 @@
+═══════════════════════════════════════════════════════════════
+  HOW TO START THE SERVER - READ THIS FIRST!
+═══════════════════════════════════════════════════════════════
+
+STEP 1: START XAMPP MYSQL
+──────────────────────────
+1. Open XAMPP Control Panel
+2. Click "Start" button next to MySQL
+3. Wait until it shows GREEN "Running" status
+4. ⚠️ MySQL MUST be running before starting the server!
+
+STEP 2: START THE SERVER
+─────────────────────────
+Open Command Prompt or PowerShell and run:
+
+    cd C:\Users\hi\Desktop\jayjo\server
+    npm start
+
+STEP 3: WHAT YOU SHOULD SEE
+────────────────────────────
+If everything works, you'll see:
+
+    ✅ Database connected successfully!
+    ✅ Database tables created successfully!
+    ✅ Default admin user created!
+       Email: admin@gmail.com
+       Password: 111111
+    🚀 Server is running on http://localhost:5000
+
+STEP 4: KEEP THE TERMINAL OPEN
+───────────────────────────────
+⚠️ DON'T CLOSE the terminal window!
+The server must stay running for the app to work.
+
+STEP 5: TEST THE SERVER
+───────────────────────
+Open your browser and go to:
+    http://localhost:5000/api/health
+
+You should see: {"success":true,"message":"Server is running"}
+
+STEP 6: NOW TRY LOGIN
+─────────────────────
+Go to your React app and login with:
+    Email: admin@gmail.com
+    Password: 111111
+
+═══════════════════════════════════════════════════════════════
+  COMMON PROBLEMS
+═══════════════════════════════════════════════════════════════
+
+❌ "Database connection failed"
+   → Fix: Start XAMPP MySQL first!
+
+❌ "Cannot connect to server"
+   → Fix: Make sure server terminal shows "Server is running"
+
+❌ Server starts then closes immediately
+   → Fix: XAMPP MySQL is not running!
+
+❌ Port 5000 already in use
+   → Fix: Close other apps using port 5000
+
+═══════════════════════════════════════════════════════════════
+
